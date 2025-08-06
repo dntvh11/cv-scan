@@ -1,0 +1,42 @@
+Senior Software Developer Position
+
+We are seeking a talented Senior Software Developer to join our dynamic development team. The ideal candidate will have strong technical skills and experience in modern software development practices.
+
+REQUIRED QUALIFICATIONS:
+• Bachelor's degree in Computer Science, Software Engineering, or related field
+• 3+ years of professional software development experience
+• Proficiency in Python programming language
+• Experience with web frameworks (Django, Flask, or FastAPI)
+• Strong knowledge of relational databases (PostgreSQL, MySQL)
+• Experience with version control systems (Git)
+• Understanding of RESTful API design and development
+• Familiarity with cloud platforms (AWS, Azure, or GCP)
+
+PREFERRED QUALIFICATIONS:
+• Master's degree in Computer Science or related field
+• Experience with containerization technologies (Docker, Kubernetes)
+• Knowledge of front-end technologies (React, Vue.js, or Angular)
+• Experience with microservices architecture
+• Familiarity with DevOps practices and CI/CD pipelines
+• Experience with data analysis libraries (pandas, NumPy, scikit-learn)
+• Knowledge of machine learning concepts
+• Certifications in cloud platforms or programming languages
+
+RESPONSIBILITIES:
+• Design, develop, and maintain high-quality software applications
+• Collaborate with cross-functional teams to define and implement new features
+• Write clean, maintainable, and well-documented code
+• Participate in code reviews and provide constructive feedback
+• Troubleshoot and debug complex technical issues
+• Mentor junior developers and contribute to team knowledge sharing
+• Stay up-to-date with emerging technologies and industry best practices
+
+SOFT SKILLS:
+• Strong problem-solving and analytical skills
+• Excellent communication and teamwork abilities
+• Ability to work independently and manage multiple projects
+• Detail-oriented with strong attention to quality
+• Adaptability to changing requirements and technologies
+• Leadership potential and mentoring capabilities
+
+We offer competitive compensation, comprehensive benefits, and opportunities for professional growth in a collaborative environment.

@@ -1,0 +1,60 @@
+Sarah Johnson
+Full-Stack Developer
+
+Contact:
+sarah.johnson@email.com | (555) 123-4567 | LinkedIn: /in/sarahjohnson
+
+Summary:
+Detail-oriented Full-Stack Developer with 3 years of experience in modern web technologies. Passionate about creating user-friendly applications and solving complex problems through code.
+
+Technical Skills:
+• Programming: Python, JavaScript, TypeScript, Java
+• Frontend: React, Vue.js, HTML5, CSS3, SASS
+• Backend: Node.js, Express, Django
+• Databases: MySQL, PostgreSQL, MongoDB
+• Cloud: Azure, Docker, Kubernetes
+• Version Control: Git, GitHub
+• Testing: Jest, Pytest, Selenium
+
+Work Experience:
+
+Full-Stack Developer | Digital Agency Pro | 2022-Present
+• Developed responsive web applications for 15+ clients
+• Built RESTful APIs using Node.js and Express
+• Implemented user authentication and authorization systems
+• Collaborated with designers to implement pixel-perfect UIs
+• Reduced page load times by 35% through optimization
+
+Web Developer | Creative Studio | 2021-2022
+• Created dynamic websites using React and Django
+• Integrated content management systems
+• Worked in agile sprints with 2-week iterations
+• Maintained and updated existing client websites
+
+Junior Developer | Local IT Company | 2020-2021
+• Assisted in developing small business websites
+• Learned industry best practices and coding standards
+• Participated in code reviews and team meetings
+
+Education:
+Associate Degree in Web Development
+Community College of Technology | 2018-2020
+
+Bootcamp Graduate
+Full-Stack Web Development Intensive | 2020
+600+ hours of hands-on coding experience
+
+Notable Projects:
+• Recipe Sharing Platform: Full-stack app with user profiles, recipe uploads, and social features
+• Inventory Management System: Built for local retail store using React and PostgreSQL
+• Weather Dashboard: Real-time weather app with geolocation and API integration
+
+Certifications:
+• Microsoft Azure Fundamentals (AZ-900)
+• Responsive Web Design Certification (freeCodeCamp)
+
+Additional Skills:
+• Agile/Scrum methodologies
+• UI/UX design principles
+• SEO optimization
+• API integration and development
